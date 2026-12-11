@@ -163,6 +163,9 @@ Une collection curée des meilleures APIs, SDKs, outils et tutoriels pour créer
 **[Paystack](https://paystack.com)** — African payment processing.
 `Pays couverts:` Nigeria, Ghana, Kenya, SA | `Docs:` [Link](https://paystack.com/docs) | `SDK Flutter:` [paystack](https://pub.dev/packages/paystack) | `SDK JS:` [paystack](https://www.npmjs.com/package/paystack)
 
+**[cheki](https://cheki.et)** — Free, open-source Ethiopian bank and mobile money receipt verification. / Vérification gratuite et open source des reçus bancaires et mobile money éthiopiens.
+`Pays couverts:` Ethiopia | `Docs:` [Link](https://cheki.et/docs) | `SDK Flutter:` [cheki](https://pub.dev/packages/cheki) | `SDK JS:` [cheki-verify](https://www.npmjs.com/package/cheki-verify)
+
 ### Identité & KYC / Identity Verification
 
 > **EN**: Identity verification services adapted for Africa.
