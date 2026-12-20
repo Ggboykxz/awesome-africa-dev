@@ -163,6 +163,9 @@ Une collection curée des meilleures APIs, SDKs, outils et tutoriels pour créer
 **[Paystack](https://paystack.com)** — African payment processing.
 `Pays couverts:` Nigeria, Ghana, Kenya, SA | `Docs:` [Link](https://paystack.com/docs) | `SDK Flutter:` [paystack](https://pub.dev/packages/paystack) | `SDK JS:` [paystack](https://www.npmjs.com/package/paystack)
 
+**[saspay-js](https://github.com/berenger27/saspay-js)** — SDK JavaScript/TypeScript non officiel pour SasPay : paiements Mobile Money (MTN, Moov, Wave, Orange Money), checkout hébergé, reversements et webhooks signés. Zéro dépendance, MIT.
+`Pays couverts:` Afrique | `Docs:` [Link](https://github.com/berenger27/saspay-js#readme) | `SDK Flutter:` ❌ | `SDK JS:` [saspay-js](https://www.npmjs.com/package/saspay-js)
+
 ### Identité & KYC / Identity Verification
 
 > **EN**: Identity verification services adapted for Africa.
